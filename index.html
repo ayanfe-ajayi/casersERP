@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Casers Group — Workspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; background: #F7F5FA; }
+      body { font-family: 'Poppins', sans-serif; color: #2D1535; }
+      input, select, textarea, button { font-family: 'Poppins', sans-serif; }
+      ::-webkit-scrollbar { width: 6px; height: 6px; }
+      ::-webkit-scrollbar-track { background: #F0ECF5; }
+      ::-webkit-scrollbar-thumb { background: #C9A8DC; border-radius: 3px; }
+      ::-webkit-scrollbar-thumb:hover { background: #9B2FA0; }
+      select {
+        appearance: none; -webkit-appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237A6885' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 12px center;
+        padding-right: 36px !important;
+        cursor: pointer;
+      }
+      select:focus { outline: none; border-color: #9B2FA0 !important; box-shadow: 0 0 0 3px rgba(155,47,160,0.12); }
+      input:focus { outline: none; border-color: #9B2FA0 !important; box-shadow: 0 0 0 3px rgba(155,47,160,0.12); }
+      textarea:focus { outline: none; border-color: #9B2FA0 !important; box-shadow: 0 0 0 3px rgba(155,47,160,0.12); }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>
